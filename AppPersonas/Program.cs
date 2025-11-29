@@ -24,9 +24,8 @@ namespace AppPersonas
             Menu();
         }
 
-        // ============================
         // LOGIN
-        // ============================
+   
         static bool Login()
         {
             var usuarios = AdministradorArchivos.LeerUsuarios();
@@ -73,9 +72,9 @@ namespace AppPersonas
             return false;
         }
 
-        // ============================
+       
         // MENÚ PRINCIPAL
-        // ============================
+     
         static void Menu()
         {
             int op = 0;
@@ -107,9 +106,8 @@ namespace AppPersonas
             } while (op != 7);
         }
 
-        // ============================
         // CREAR PERSONA
-        // ============================
+     
         static void CrearPersona()
         {
             var personas = AdministradorArchivos.LeerPersonas();
@@ -205,9 +203,9 @@ namespace AppPersonas
             Console.WriteLine("✅ Persona creada.");
         }
 
-        // ============================
+       
         // EDITAR PERSONA
-        // ============================
+       
         static void EditarPersona()
         {
             var personas = AdministradorArchivos.LeerPersonas();
@@ -272,9 +270,9 @@ namespace AppPersonas
             Console.WriteLine("✅ Persona editada.");
         }
 
-        // ============================
+       
         // ELIMINAR PERSONA
-        // ============================
+       
         static void EliminarPersona()
         {
             var personas = AdministradorArchivos.LeerPersonas();
@@ -312,9 +310,9 @@ namespace AppPersonas
             }
         }
 
-        // ============================
+       
         // LISTAR
-        // ============================
+        
         static void ListarPersonas()
         {
             var personas = AdministradorArchivos.LeerPersonas();
@@ -327,9 +325,9 @@ namespace AppPersonas
             }
         }
 
-        // ============================
-        // INFORME POR CIUDAD (FORMATO EXACTO)
-        // ============================
+        
+        // INFORME POR CIUDAD 
+        
         static void InformePorCiudad()
         {
             var personas = AdministradorArchivos.LeerPersonas();
@@ -367,9 +365,9 @@ namespace AppPersonas
             Console.WriteLine($"Total General:\t\t\t{totalGeneral:N2}\n");
         }
 
-        // ============================
+        
         // EXPORTAR A EXCEL
-        // ============================
+       
         static void ExportarExcel()
         {
             var personas = AdministradorArchivos.LeerPersonas();

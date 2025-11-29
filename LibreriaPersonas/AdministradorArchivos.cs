@@ -56,7 +56,7 @@ namespace LibreriaPersonas
             return File.ReadAllLines(RutaPersonas)
     .Where(l => !string.IsNullOrWhiteSpace(l))
     .Select(l => l.Split(','))
-    .Where(d => d.Length == 6)   // <── filtro
+    .Where(d => d.Length == 6)  
     .Select(d => new Persona(
         int.Parse(d[0]),
         d[1],
@@ -82,9 +82,9 @@ namespace LibreriaPersonas
             File.AppendAllLines(RutaLog, new[] { linea });
         }
 
-        // ============================
+       
         // EXPORTAR A EXCEL
-        // ============================
+        
         public static string ExportarExcel(List<Persona> personas)
         {
             using (var fs = new FileStream(RutaExcel, FileMode.Create, FileAccess.Write))
